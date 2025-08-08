@@ -1,13 +1,13 @@
-# discord-sitteru
+# KawazBuster
 
-[![apply](https://github.com/exphh/discord-sitteru/actions/workflows/apply.yaml/badge.svg)](https://github.com/exphh/discord-sitteru/actions/workflows/apply.yaml)
+[![apply](https://github.com/exphh/KawazBuster/actions/workflows/apply.yaml/badge.svg)](https://github.com/exphh/KawazBuster/actions/workflows/apply.yaml)
 
 ## これなに？
 
 PHH砂場のDiscordサーバーのterraform管理リポジトリです。
 
 ## セットアップ
-1. このリポジトリをcloneしてください `git clone git@github.com:exphh/discord-sitteru.git && cd discord-sitteru`
+1. このリポジトリをcloneしてください `git clone git@github.com:exphh/KawazBuster.git && cd KawazBuster`
 1. `terraform init` を実行します
 
 ## 権限を追加する
