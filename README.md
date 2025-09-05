@@ -1,4 +1,4 @@
-# cndp
+# boxer
 
 [![apply](https://github.com/exphh/KawazBuster/actions/workflows/apply.yaml/badge.svg)](https://github.com/exphh/KawazBuster/actions/workflows/apply.yaml)
 
